@@ -2200,6 +2200,50 @@
   "height": "816"
  },
  {
+  "entry_id": "p000087",
+  "wp_id": 569,
+  "type": "places",
+  "slug": "balashi-ghat-gaibandha",
+  "district": "Gaibandha",
+  "division": "Rangpur",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "path_large": "places/gaibandha/balashi-ghat-gaibandha/01-1200.webp",
+  "path_thumb": "places/gaibandha/balashi-ghat-gaibandha/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/balashi-ghat-gaibandha/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/balashi-ghat-gaibandha/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Bangladesh_railway_launch_in_Balashi_ghat_of_Teesta_river_in_May%2C_2014.JPG",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 3.0",
+  "credit": "Ibrahim Husain Meraj",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_railway_launch_in_Balashi_ghat_of_Teesta_river_in_May%2C_2014.JPG",
+  "alt_bn": "বালাসী ঘাট",
+  "width": 1200,
+  "height": 900
+ },
+ {
+  "entry_id": "p000087",
+  "wp_id": 569,
+  "type": "places",
+  "slug": "balashi-ghat-gaibandha",
+  "district": "Gaibandha",
+  "division": "Rangpur",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "path_large": "places/gaibandha/balashi-ghat-gaibandha/02-1200.webp",
+  "path_thumb": "places/gaibandha/balashi-ghat-gaibandha/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/balashi-ghat-gaibandha/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/balashi-ghat-gaibandha/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bangladesh_railway_launch_in_Balashi_ghat_of_Teesta_river_in_May%2C_2014_01.JPG",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 3.0",
+  "credit": "Ibrahim Husain Meraj",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_railway_launch_in_Balashi_ghat_of_Teesta_river_in_May%2C_2014_01.JPG",
+  "alt_bn": "বালাসী ঘাট",
+  "width": 1200,
+  "height": 900
+ },
+ {
   "entry_id": "p000263",
   "wp_id": "757",
   "type": "places",
@@ -3658,7 +3702,7 @@
   "slug": "chini-mosque-nilphamari",
   "district": "Nilphamari",
   "division": "Rangpur",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/nilphamari/chini-mosque-nilphamari/01-1200.webp",
   "path_thumb": "places/nilphamari/chini-mosque-nilphamari/01-600.webp",
@@ -3670,8 +3714,8 @@
   "credit": "Md. Rahat Ali 71",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%88%E0%A6%AF%E0%A6%BC%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
   "alt_bn": "চিনি মসজিদ",
-  "width": 1200,
-  "height": 1019
+  "width": "1200",
+  "height": "1019"
  },
  {
   "entry_id": "p000196",
@@ -5000,7 +5044,7 @@
   "slug": "chaprakot-mound-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/chaprakot-mound-rangpur/01-1200.webp",
   "path_thumb": "places/rangpur/chaprakot-mound-rangpur/01-600.webp",
@@ -5012,8 +5056,8 @@
   "credit": "Ragib Rownak Shanti",
   "credit_url": "https://commons.wikimedia.org/wiki/File:CHAPRAKOT_MOUND%289%29.jpg",
   "alt_bn": "চাপড়াকোট ঢিবি",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002143",
@@ -5022,7 +5066,7 @@
   "slug": "chaprakot-mound-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/chaprakot-mound-rangpur/02-1200.webp",
   "path_thumb": "places/rangpur/chaprakot-mound-rangpur/02-600.webp",
@@ -5034,8 +5078,8 @@
   "credit": "Ragib Rownak Shanti",
   "credit_url": "https://commons.wikimedia.org/wiki/File:CHAPRAKOT_MOUND%281%29.jpg",
   "alt_bn": "চাপড়াকোট ঢিবি",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002143",
@@ -5044,7 +5088,7 @@
   "slug": "chaprakot-mound-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/chaprakot-mound-rangpur/03-1200.webp",
   "path_thumb": "places/rangpur/chaprakot-mound-rangpur/03-600.webp",
@@ -5056,8 +5100,8 @@
   "credit": "Ragib Rownak Shanti",
   "credit_url": "https://commons.wikimedia.org/wiki/File:CHAPRAKOT_MOUND%2810%29.jpg",
   "alt_bn": "চাপড়াকোট ঢিবি",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002143",
@@ -5066,7 +5110,7 @@
   "slug": "chaprakot-mound-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/chaprakot-mound-rangpur/04-1200.webp",
   "path_thumb": "places/rangpur/chaprakot-mound-rangpur/04-600.webp",
@@ -5078,8 +5122,8 @@
   "credit": "Ragib Rownak Shanti",
   "credit_url": "https://commons.wikimedia.org/wiki/File:CHAPRAKOT_MOUND%2811%29.jpg",
   "alt_bn": "চাপড়াকোট ঢিবি",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002143",
@@ -5088,7 +5132,7 @@
   "slug": "chaprakot-mound-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/chaprakot-mound-rangpur/05-1200.webp",
   "path_thumb": "places/rangpur/chaprakot-mound-rangpur/05-600.webp",
@@ -5100,8 +5144,8 @@
   "credit": "Ragib Rownak Shanti",
   "credit_url": "https://commons.wikimedia.org/wiki/File:CHAPRAKOT_MOUND%2812%29.jpg",
   "alt_bn": "চাপড়াকোট ঢিবি",
-  "width": 1200,
-  "height": 673
+  "width": "1200",
+  "height": "673"
  },
  {
   "entry_id": "p002143",
@@ -5110,7 +5154,7 @@
   "slug": "chaprakot-mound-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/chaprakot-mound-rangpur/06-1200.webp",
   "path_thumb": "places/rangpur/chaprakot-mound-rangpur/06-600.webp",
@@ -5122,8 +5166,8 @@
   "credit": "Ragib Rownak Shanti",
   "credit_url": "https://commons.wikimedia.org/wiki/File:CHAPRAKOT_MOUND%2813%29.jpg",
   "alt_bn": "চাপড়াকোট ঢিবি",
-  "width": 1200,
-  "height": 673
+  "width": "1200",
+  "height": "673"
  },
  {
   "entry_id": "p001986",
@@ -6144,7 +6188,7 @@
   "slug": "pareshnath-temple-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/pareshnath-temple-rangpur/01-1200.webp",
   "path_thumb": "places/rangpur/pareshnath-temple-rangpur/01-600.webp",
@@ -6156,8 +6200,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Pareshnath_Temple%2C_Rangpur_10.jpg",
   "alt_bn": "পরেশনাথ মন্দির, রংপুর",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002145",
@@ -6166,7 +6210,7 @@
   "slug": "pareshnath-temple-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/pareshnath-temple-rangpur/02-1200.webp",
   "path_thumb": "places/rangpur/pareshnath-temple-rangpur/02-600.webp",
@@ -6178,8 +6222,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Pareshnath_Temple%2C_Rangpur_01.jpg",
   "alt_bn": "পরেশনাথ মন্দির, রংপুর",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002145",
@@ -6188,7 +6232,7 @@
   "slug": "pareshnath-temple-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/pareshnath-temple-rangpur/03-1200.webp",
   "path_thumb": "places/rangpur/pareshnath-temple-rangpur/03-600.webp",
@@ -6200,8 +6244,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Pareshnath_Temple%2C_Rangpur_02.jpg",
   "alt_bn": "পরেশনাথ মন্দির, রংপুর",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002145",
@@ -6210,7 +6254,7 @@
   "slug": "pareshnath-temple-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/pareshnath-temple-rangpur/04-1200.webp",
   "path_thumb": "places/rangpur/pareshnath-temple-rangpur/04-600.webp",
@@ -6222,8 +6266,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Pareshnath_Temple%2C_Rangpur_03.jpg",
   "alt_bn": "পরেশনাথ মন্দির, রংপুর",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002145",
@@ -6232,7 +6276,7 @@
   "slug": "pareshnath-temple-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/pareshnath-temple-rangpur/05-1200.webp",
   "path_thumb": "places/rangpur/pareshnath-temple-rangpur/05-600.webp",
@@ -6244,8 +6288,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Pareshnath_Temple%2C_Rangpur_04.jpg",
   "alt_bn": "পরেশনাথ মন্দির, রংপুর",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002145",
@@ -6254,7 +6298,7 @@
   "slug": "pareshnath-temple-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/pareshnath-temple-rangpur/06-1200.webp",
   "path_thumb": "places/rangpur/pareshnath-temple-rangpur/06-600.webp",
@@ -6266,8 +6310,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Pareshnath_Temple%2C_Rangpur_05.jpg",
   "alt_bn": "পরেশনাথ মন্দির, রংপুর",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p000598",
@@ -6290,6 +6334,72 @@
   "alt_bn": "প্রয়াস সেনা বিনোদন পার্ক",
   "width": "1200",
   "height": "675"
+ },
+ {
+  "entry_id": "p002184",
+  "wp_id": "",
+  "type": "places",
+  "slug": "rangpur-public-library-rangpur",
+  "district": "Rangpur",
+  "division": "Rangpur",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "path_large": "places/rangpur/rangpur-public-library-rangpur/01-1200.webp",
+  "path_thumb": "places/rangpur/rangpur-public-library-rangpur/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/rangpur/rangpur-public-library-rangpur/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/rangpur/rangpur-public-library-rangpur/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Rangpur_Public_Library_IMG_20231011_141646_873.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "BadhonCR",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Rangpur_Public_Library_IMG_20231011_141646_873.jpg",
+  "alt_bn": "রংপুর পাবলিক লাইব্রেরি",
+  "width": 1200,
+  "height": 527
+ },
+ {
+  "entry_id": "p002184",
+  "wp_id": "",
+  "type": "places",
+  "slug": "rangpur-public-library-rangpur",
+  "district": "Rangpur",
+  "division": "Rangpur",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "path_large": "places/rangpur/rangpur-public-library-rangpur/02-1200.webp",
+  "path_thumb": "places/rangpur/rangpur-public-library-rangpur/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/rangpur/rangpur-public-library-rangpur/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/rangpur/rangpur-public-library-rangpur/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Rangpur_Public_Library_IMG_20231011_141657_246.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "BadhonCR",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Rangpur_Public_Library_IMG_20231011_141657_246.jpg",
+  "alt_bn": "রংপুর পাবলিক লাইব্রেরি",
+  "width": 1200,
+  "height": 527
+ },
+ {
+  "entry_id": "p002184",
+  "wp_id": "",
+  "type": "places",
+  "slug": "rangpur-public-library-rangpur",
+  "district": "Rangpur",
+  "division": "Rangpur",
+  "image_no": 3,
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "path_large": "places/rangpur/rangpur-public-library-rangpur/03-1200.webp",
+  "path_thumb": "places/rangpur/rangpur-public-library-rangpur/03-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/rangpur/rangpur-public-library-rangpur/03-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/rangpur/rangpur-public-library-rangpur/03-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Rangpur_Public_library.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Md. kamrul hasan",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Rangpur_Public_library.jpg",
+  "alt_bn": "রংপুর পাবলিক লাইব্রেরি",
+  "width": 1200,
+  "height": 900
  },
  {
   "entry_id": "p001199",
@@ -6914,7 +7024,7 @@
   "slug": "nanuhar-sath-songho-horibasor-mondir-thakurgaon",
   "district": "Thakurgaon",
   "division": "Rangpur",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/thakurgaon/nanuhar-sath-songho-horibasor-mondir-thakurgaon/01-1200.webp",
   "path_thumb": "places/thakurgaon/nanuhar-sath-songho-horibasor-mondir-thakurgaon/01-600.webp",
@@ -6926,8 +7036,8 @@
   "credit": "Shuvoroy999",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A7%8E_%E0%A6%B8%E0%A6%82%E0%A6%98_%E0%A6%B9%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0.jpg",
   "alt_bn": "নানুহার সৎ সংঘ হরিবাসর মন্দির",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002031",
