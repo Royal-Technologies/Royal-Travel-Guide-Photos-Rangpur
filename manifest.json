@@ -314,7 +314,7 @@
   "slug": "gopal-lal-hostel-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "hotels/rangpur/gopal-lal-hostel-rangpur/01-1200.webp",
   "path_thumb": "hotels/rangpur/gopal-lal-hostel-rangpur/01-600.webp",
@@ -326,8 +326,8 @@
   "credit": "Masnad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2_%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%B9%E0%A6%B2%2C_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C%2C_%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A5%A4.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "h004130",
@@ -336,7 +336,7 @@
   "slug": "gopal-lal-hostel-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "hotels/rangpur/gopal-lal-hostel-rangpur/02-1200.webp",
   "path_thumb": "hotels/rangpur/gopal-lal-hostel-rangpur/02-600.webp",
@@ -348,8 +348,8 @@
   "credit": "Masnad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%BF%E0%A6%8F%E0%A6%B2_%E0%A6%B9%E0%A6%B2%28%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%B9%E0%A6%B2%29%2C_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C%E0%A5%A4.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "h003411",
@@ -2580,7 +2580,7 @@
   "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
   "district": "Gaibandha",
   "division": "Rangpur",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/01-1200.webp",
   "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/01-600.webp",
@@ -2592,8 +2592,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_01.jpg",
   "alt_bn": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002113",
@@ -2602,7 +2602,7 @@
   "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
   "district": "Gaibandha",
   "division": "Rangpur",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/02-1200.webp",
   "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/02-600.webp",
@@ -2614,8 +2614,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_02.jpg",
   "alt_bn": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী",
-  "width": 1200,
-  "height": 734
+  "width": "1200",
+  "height": "734"
  },
  {
   "entry_id": "p002113",
@@ -2624,7 +2624,7 @@
   "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
   "district": "Gaibandha",
   "division": "Rangpur",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/03-1200.webp",
   "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/03-600.webp",
@@ -2636,8 +2636,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_03.jpg",
   "alt_bn": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী",
-  "width": 800,
-  "height": 1200
+  "width": "800",
+  "height": "1200"
  },
  {
   "entry_id": "p002113",
@@ -2646,7 +2646,7 @@
   "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
   "district": "Gaibandha",
   "division": "Rangpur",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/04-1200.webp",
   "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/04-600.webp",
@@ -2658,8 +2658,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_04.jpg",
   "alt_bn": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী",
-  "width": 800,
-  "height": 1200
+  "width": "800",
+  "height": "1200"
  },
  {
   "entry_id": "p002113",
@@ -2668,7 +2668,7 @@
   "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
   "district": "Gaibandha",
   "division": "Rangpur",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/05-1200.webp",
   "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/05-600.webp",
@@ -2680,8 +2680,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_05.jpg",
   "alt_bn": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী",
-  "width": 675,
-  "height": 1200
+  "width": "675",
+  "height": "1200"
  },
  {
   "entry_id": "p002113",
@@ -2690,7 +2690,7 @@
   "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
   "district": "Gaibandha",
   "division": "Rangpur",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/06-1200.webp",
   "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/06-600.webp",
@@ -2702,8 +2702,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_06.jpg",
   "alt_bn": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী",
-  "width": 675,
-  "height": 1200
+  "width": "675",
+  "height": "1200"
  },
  {
   "entry_id": "p001892",
@@ -4378,6 +4378,28 @@
   "height": "900"
  },
  {
+  "entry_id": "p000647",
+  "wp_id": 1171,
+  "type": "places",
+  "slug": "saidpur-railway-workshop-museum",
+  "district": "Nilphamari",
+  "division": "Rangpur",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "path_large": "places/nilphamari/saidpur-railway-workshop-museum/01-1200.webp",
+  "path_thumb": "places/nilphamari/saidpur-railway-workshop-museum/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/nilphamari/saidpur-railway-workshop-museum/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/nilphamari/saidpur-railway-workshop-museum/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/%E0%A6%B8%E0%A7%88%E0%A6%AF%E0%A6%BC%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Rono Mohit Bakshi",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%88%E0%A6%AF%E0%A6%BC%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE.jpg",
+  "alt_bn": "সৈয়দপুর রেলওয়ে কারখানা ও ঐতিহ্য",
+  "width": 1200,
+  "height": 584
+ },
+ {
   "entry_id": "p002324",
   "wp_id": "",
   "type": "places",
@@ -5308,7 +5330,7 @@
   "slug": "alokbortika-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/alokbortika-rangpur/01-1200.webp",
   "path_thumb": "places/rangpur/alokbortika-rangpur/01-600.webp",
@@ -5320,8 +5342,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%BE%2C_%E0%A6%AC%E0%A7%87%E0%A6%97%E0%A6%AE_%E0%A6%B0%E0%A7%8B%E0%A6%95%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%2C_%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg",
   "alt_bn": "আলোকবর্তিকা",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001985",
