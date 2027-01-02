@@ -3762,6 +3762,28 @@
   "height": "900"
  },
  {
+  "entry_id": "p000818",
+  "wp_id": 1368,
+  "type": "places",
+  "slug": "tin-bigha-corridor-dahagram",
+  "district": "Lalmonirhat",
+  "division": "Rangpur",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "path_large": "places/lalmonirhat/tin-bigha-corridor-dahagram/01-1200.webp",
+  "path_thumb": "places/lalmonirhat/tin-bigha-corridor-dahagram/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/lalmonirhat/tin-bigha-corridor-dahagram/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/lalmonirhat/tin-bigha-corridor-dahagram/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/BGB_Check_post_as_seen_from_Dahagram_end_of_Tin_Bigha_Corridor.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY 4.0",
+  "credit": "Kingshuk Mondal",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:BGB_Check_post_as_seen_from_Dahagram_end_of_Tin_Bigha_Corridor.jpg",
+  "alt_bn": "তিন বিঘা করিডোর ও দহগ্রাম",
+  "width": 1200,
+  "height": 675
+ },
+ {
   "entry_id": "p001914",
   "wp_id": "",
   "type": "places",
@@ -4379,12 +4401,12 @@
  },
  {
   "entry_id": "p000647",
-  "wp_id": 1171,
+  "wp_id": "1171",
   "type": "places",
   "slug": "saidpur-railway-workshop-museum",
   "district": "Nilphamari",
   "division": "Rangpur",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/nilphamari/saidpur-railway-workshop-museum/01-1200.webp",
   "path_thumb": "places/nilphamari/saidpur-railway-workshop-museum/01-600.webp",
@@ -4396,8 +4418,8 @@
   "credit": "Rono Mohit Bakshi",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%88%E0%A6%AF%E0%A6%BC%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE.jpg",
   "alt_bn": "সৈয়দপুর রেলওয়ে কারখানা ও ঐতিহ্য",
-  "width": 1200,
-  "height": 584
+  "width": "1200",
+  "height": "584"
  },
  {
   "entry_id": "p002324",
